@@ -1,5 +1,5 @@
 # TASK 2- Análisis de los datos financieros GARCH
-[Fichero HTML de la actividad disponible aqu](https://drive.google.com/open?id=1Byd_2rPW09luwE3Zn46HEL8PD4tpz1O5)
+[Fichero HTML de la actividad disponible aquí](https://drive.google.com/open?id=1Byd_2rPW09luwE3Zn46HEL8PD4tpz1O5)
 ## Apartado 1
 Construcción de los modeolos xARCH para los activos:
 *     ASML.AS- ASML Holding N.V.
