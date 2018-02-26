@@ -1,5 +1,5 @@
 ##TASK 1-1- Estudio de la correlación
-[Fichero HTML de la actividad disponible aquí](https://drive.google.com/open?id=1KQ0ahrs6JpqpAZ9cKHZc-djj5pXV9_Ep)
+[Fichero HTML de la actividad disponible aquí](https://drive.google.com/open?id=1KQ0ahrs6JpqpAZ9cKHZc-djj5pXV9_Ep) [para leer el archivo hay que descargarlo]
 
 _Incluye conceptos como: descarga de datos financieros, manejo de datos, mapa de calor, rolling correlation y recursive correlation_
 
